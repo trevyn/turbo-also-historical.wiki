@@ -1,0 +1,1 @@
+Perhaps one of Wikipedia's best principles is to "be bold": https://en.wikipedia.org/wiki/Wikipedia:Be_bold
