@@ -1,6 +1,4 @@
-https://discord.gg/w9tqdgj2qg
-
-## What's the deal with heavy use of GitHub and Discord in such key platform roles?
+## Free and open? But GitHub and Discord are so proprietary.
 
 - Ideally, everything would be completely, open, free, and community-led. All other things equal, we would migrate to any more substantially community-led solution — this is an important philosophical position.
 
