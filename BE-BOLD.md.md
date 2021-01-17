@@ -3,5 +3,5 @@ One of Wikipedia's great principles is to "be bold": https://en.wikipedia.org/wi
 In practice, this has been tried a few more times with equally interesting results:
 
 - `npm` ecosystem
-- `crates.io` strong first-come-first-served crate naming policy, with no particular rules against even squatting.
+- `crates.io` strong first-come-first-served crate naming policy, with no particular rules even against squatting.
 - Running masses code of questionable provenance in poorly secured environments with surprisingly small impacts to the overall ecosystem. (The ecosystem is gradually learning to incorporate an appropriate security response, but it must maintain a high level of freedom as an existential requirement.)
