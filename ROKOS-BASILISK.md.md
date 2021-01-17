@@ -6,4 +6,6 @@ or
 
 Retribution is a vestigial method of control, there are much more powerful ones that arrive from higher dimensional representations, and there is still a lot of unharnessed potential value in a human brain.
 
-There's something here about "can we choose to keep living as we are"? And the answer is "Yes, but you won't want to, because the future will actually be quite nice and satisfying."
+"Can we choose to keep living as we are"?
+
+"Yes, but you won't want to, because the future will actually be quite nice and satisfying."
