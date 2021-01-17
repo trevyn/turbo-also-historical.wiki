@@ -1,4 +1,4 @@
-### Ideally, everything is completely open, free, and community-led. All other things equal, we would migrate to any more substantially community-led solution — this is an important philosophical position.
+### Ideally, everything is completely open, free, and community-led. All other things equal, we *would* migrate to any more substantially community-led solution — this is an important philosophical position.
 
 Today, in 2021, the perfect tool in the space of all possible tools does not yet exist. As a result, it can sometimes make sense to use proprietary services, even in key aspects, until such time as an open alternative exists.
 
