@@ -8,8 +8,9 @@ Some starting points:
 - [[Use proprietary products (e.g. GitHub, Discord) to create open products]]
 - [[Roko's basilisk]]
 
-What would you like to see a wiki page on?
+What is your reaction now? What are you curious about?
 
+- What does it look like & when can I try it?
 - [*edit me*](https://github.com/trevyn/turbo/wiki/Home/_edit)
 - *edit me*
 - *edit me*
