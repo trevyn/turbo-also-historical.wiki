@@ -1,0 +1,1 @@
+It is an explicit decision to never accept monetary donations for the project.
