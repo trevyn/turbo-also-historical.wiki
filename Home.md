@@ -1,3 +1,5 @@
-Welcome to the turbo wiki!
+Turbo's first incarnation is likely to be "A modern, free, and open personal knowledge management app. Focused on the techniques of spaced repetition, incremental reading, and zettelkasten."
+
+But the philosophy goes deeper.
 
 Some starting points: [[BE-BOLD.md]], [[COMMUNITY.md]]
