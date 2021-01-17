@@ -10,7 +10,7 @@ Some starting points:
 
 What would you like to see a wiki page on?
 
-- *edit me*
+- [*edit me*](https://github.com/trevyn/turbo/wiki/Home/_edit)
 - *edit me*
 - *edit me*
 - *and me*
