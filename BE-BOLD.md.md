@@ -1,4 +1,4 @@
-Perhaps one of Wikipedia's best principles is to "be bold": https://en.wikipedia.org/wiki/Wikipedia:Be_bold
+One of Wikipedia's great principles is to "be bold": https://en.wikipedia.org/wiki/Wikipedia:Be_bold
 
 In practice, this has been tried a few more times with equally interesting results:
 
