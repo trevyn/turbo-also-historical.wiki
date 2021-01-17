@@ -1,7 +1,7 @@
 ```svelte
 <script>
 
- import { t } from "@turbo-lang/t"; 
+ import { t } from "https://cdn.skypack.dev/@turbo-lang/t"; 
 
  let count = t.getItem("count") ?? 0;
  t.setItem(key, count + 1);
