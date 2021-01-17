@@ -1,6 +1,6 @@
-[[Home]]
-[[Be bold]]
-[[Use proprietary products (e.g. GitHub, Discord) to create open products]]
+[[Home]]<br>
+[[Be bold]]<br>
+[[Use proprietary products (e.g. GitHub, Discord) to create open products]]<br>
 [[Roko's basilisk]]
 
 Please constructively, collaboratively edit this wiki!
