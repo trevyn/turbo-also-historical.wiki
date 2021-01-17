@@ -7,3 +7,10 @@ Some starting points:
 - [[Be bold]]
 - [[Use proprietary products (e.g. GitHub, Discord) to create open products]]
 - [[Roko's basilisk]]
+
+What would you like to see a wiki page on?
+
+- *edit me*
+- *edit me*
+- *edit me*
+- *and me*
