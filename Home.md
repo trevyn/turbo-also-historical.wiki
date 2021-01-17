@@ -2,4 +2,7 @@ Turbo's first incarnation is likely to be "A modern, free, and open personal kno
 
 But the philosophy goes deeper.
 
-Some starting points: [[BE-BOLD.md]], [[COMMUNITY.md]]
+Some starting points:
+
+- [[Be bold]]
+- [[Use proprietary products (e.g. GitHub, Discord) to create open products]]
