@@ -1,4 +1,4 @@
-## Free and open? But GitHub and Discord are so proprietary.
+## Use proprietary products (e.g. GitHub, Discord) to create open products
 
 - Ideally, everything would be completely open, free, and community-led. All other things equal, we would migrate to any more substantially community-led solution — this is an important philosophical position.
 
