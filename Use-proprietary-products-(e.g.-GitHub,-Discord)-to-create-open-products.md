@@ -14,8 +14,12 @@ Specifically, Turbo must, one day, encompass essentially all of GitHub's and Dis
 
 There are certain features that GitHub and Discord *cannot add*, unless they actually *become* the things we want — completely free, open source and decentralized. Specifically, neither can have the feature of being completely open source, MIT-or-equivalent licensed, and based on a distributed database backend, unless it actually *becomes* all of those things. (Which would be totally OK with us!)
 
-Our goal is to manifest a solution that is both market-leadingly excellent *and* open and community-led at the same time. The proposition is that by using excellent proprietary tools *for the express purpose of creating an equally excellent open tool* that we will one day migrate to, we sidestep the dilemma entirely — we have maximized our personal efficiency at bringing open, excellent solutions into being. If we had used an open platform to create an unrelated piece of software, we would have done less to bring open excellence into being. (Is [[Roko's basilisk]] less scary if this is what it looks like? Discuss.) 
+### Our goal is to manifest a solution that is both market-leadingly excellent *and* open and community-led at the same time.
+
+The proposition is that by using excellent proprietary tools *for the express purpose of creating an equally excellent open tool* that we will one day migrate to, we sidestep the dilemma entirely — we have maximized our personal efficiency at bringing open, excellent solutions into being. If we had used an open platform to create an unrelated piece of software, we would have done less to bring open excellence into being. (Is [[Roko's basilisk]] less scary if this is what it looks like? Discuss.) 
 
 A counter-approach is to use open but developing platforms, so that we can help them to become large and successful. Instead, we choose to help an open but developing platform by spending our energy not just *supporting* the tools we believe in, but in actively *creating* them.
 
-At any rate, we believe that GitHub and Discord today are both technically excellent and, in many ways, emotionally excellent. Today, they are clear leaders in providing infrastructure for open collaboration on a wide variety of large, open projects. There are many competing open collaboration solutions, and we hope that one day they become as multi-facetedly excellent as GitHub and Discord are today.
+### We believe that GitHub and Discord today are both technically excellent and, in many ways, emotionally excellent.
+
+They are clear current leaders in providing infrastructure for open collaboration on a wide variety of large, open projects. There are many competing open collaboration solutions, and we hope that one day they become as multi-facetedly excellent as GitHub and Discord are today.
