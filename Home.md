@@ -6,3 +6,4 @@ Some starting points:
 
 - [[Be bold]]
 - [[Use proprietary products (e.g. GitHub, Discord) to create open products]]
+- [[Roko's basilisk]]
