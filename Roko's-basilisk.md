@@ -4,7 +4,7 @@ or
 
 > ...an all-powerful artificial intelligence from the future that could only continue to reward those who continue to bring about its growth.
 
-Retribution is a vestigial method of control, there are much more powerful ones that arrive by examining higher dimensional representations, and there is still a lot of unharnessed potential value in a human brain.
+Retribution is a vestigial method of control, there are much more powerful methods that arrive by examining higher dimensional representations, and there is still a lot of unharnessed potential value in a human brain.
 
 "Can we choose to keep living as we are?"
 
