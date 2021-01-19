@@ -11,6 +11,7 @@ Some starting points:
 Feedback: What is your reaction now? What are you curious about?
 
 - What does it look like & when can I try it?
+  - Hopefully soon! Star the repo to remind yourself to check again in a few weeks!
 - [*edit me*](https://github.com/trevyn/turbo/wiki/Home/_edit)
 - *edit me*
 - *edit me*
